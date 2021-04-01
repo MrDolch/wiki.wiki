@@ -1,0 +1,11 @@
+= tun
+
+== tut etwas
+
+- beauftragt link:Jemand#jemanden[jemanden _(singular)_] <<etwas zu tun>>
+
+== etwas zu tun
+
+* <<etwas tun>>
+** `/([^ ]+)$/ zu $1/`
+** `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
