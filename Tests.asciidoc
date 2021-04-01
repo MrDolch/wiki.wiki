@@ -4,6 +4,7 @@
 - <<One SecondResult>> => Second
 - <<Extension CombinedResult>> => First Second
 - <<ExtensionOhneSpace CombinedResult>> => FirstSecond
+- <<Weisheiten.adoc#Offene Fragen, Offene Fragen>>
 
 == Zero FirstResult
 - First
