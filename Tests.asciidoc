@@ -1,5 +1,3 @@
-ifdef::env-github[:outfilesuffix: .adoc]
-
 = Tests
 
 - <<Zero FirstResult>> => First
