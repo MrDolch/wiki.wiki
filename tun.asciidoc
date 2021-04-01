@@ -6,7 +6,7 @@ Jeder tut etwas tun. so ist die Welt.
 
 - arbeitet 
 - beauftragt link:Jemand#jemanden[jemanden ^singular^]  link:Zeiten#irgendwann[irgendwann^?^] <<etwas zu tun>>
-- beauftragt link:Jemand#jemanden[jemanden~singular akkusativ~]  link:Zeiten#irgendwann[irgendwann~?~] <<etwas zu tun>>
+- beauftragt link:Jemand#jemanden[jemanden~singular~akkusativ~]  link:Zeiten#irgendwann[irgendwann~?~] <<etwas zu tun>>
 - trinkt
 
 == etwas zu tun
