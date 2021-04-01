@@ -12,6 +12,8 @@ Jeder tut etwas tun. so ist die Welt.
 - beauftragt link:Jemand#jemanden[jemanden~singular~ ~akkusativ~]  link:Zeiten#irgendwann[irgendwann~?~] <<etwas zu tun>>
 - Jeder tut etwas tun. so ist die Welt.
 - beauftragt link:Jemand#jemanden[jemanden ~singular~ ~akkusativ~]  link:Zeiten#irgendwann[irgendwann ~?~] <<etwas zu tun>>
+- Jeder tut etwas tun. so ist die Welt.
+- beauftragt link:Jemand#jemanden[jemanden~singular~ ~akkusativ~^?^]  link:Zeiten#irgendwann[irgendwann^?^] <<etwas zu tun>>
 - trinkt
 
 == etwas zu tun
