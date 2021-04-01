@@ -4,8 +4,9 @@ Jeder tut etwas tun. so ist die Welt.
 
 == tut etwas
 
-- arbeitet
-- beauftragt link:Jemand#jemanden[jemanden _(singular)_] <<etwas zu tun>>
+- arbeitet 
+- beauftragt link:Jemand#jemanden[jemanden ^singular^]  link:Zeiten#irgendwann[irgendwann^?^] <<etwas zu tun>>
+- beauftragt link:Jemand#jemanden[jemanden~singular~]  link:Zeiten#irgendwann[irgendwann~?~] <<etwas zu tun>>
 - trinkt
 
 == etwas zu tun
