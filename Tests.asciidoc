@@ -14,7 +14,7 @@ ifdef::env-github[:outfilesuffix: .adoc]
 _g1 in weiblich, männlich, sächlich_;
 _n1 in singular, plural_
 
-- link:Adjektiv[Adektiv _schwach g1 n1 akkusativ_]
+- link:Adjektiv[Adjektiv _schwach g1 n1 akkusativ_]
 
 == Zero FirstResult
 - First
