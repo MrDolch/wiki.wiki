@@ -1,8 +1,9 @@
 = Tests
-- {Zero FirstResult} => First
-- {One SecondResult} => Second
-- {Extension CombinedResult} => First Second
-- {ExtensionOhneSpace CombinedResult} => FirstSecond
+
+- <<Zero FirstResult>> => First
+- <<One SecondResult>> => Second
+- <<Extension CombinedResult>> => First Second
+- <<ExtensionOhneSpace CombinedResult>> => FirstSecond
 
 == Zero FirstResult
 - First
@@ -13,10 +14,10 @@
 - Second
 
 == Extension CombinedResult
-- First {Extension}
+- First <<Extension>>
 
 == Extension
 - Second
 
 == ExtensionOhneSpace CombinedResult
-- First{Extension}
+- First<<Extension>>
