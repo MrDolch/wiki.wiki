@@ -9,21 +9,24 @@
 == etwas zu tun
 
 * <<etwas tun>>
-** `/([^ ]+)$/ zu $1/`
-** `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
+    `/([^ ]+)$/ zu $1/`
+    `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
+* <<etwas tun>>
+    `/([^ ]+)$/ zu $1/`
+    `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
 
 == etwas tun
 
 * <<tut etwas>>
-	** `/^([^ ]+)t(.*)$/$2 $1en/`
-	** `/een$/en/`
-	** `/elen$/eln/`
-	** `/eren$/ern/`
-	** `/\bissen$/essen/`
-	** `/schläfen/schlafen/`
-	** `/schlägen/schlagen/`
-	** `/siehen$/sehen/`
-	** `/sprichen$/sprechen/`
-	** `/triffen$/treffen/`
-	** `/\b(um|durch|ein|auf|hin|her|runter) ([^ ]+)$/$1$2/`
-	** `/fähren$/fahren/`
+	`/^([^ ]+)t(.*)$/$2 $1en/`
+	`/een$/en/`
+	`/elen$/eln/`
+        `/eren$/ern/`
+	`/\bissen$/essen/`
+	`/schläfen/schlafen/`
+	`/schlägen/schlagen/`
+	`/siehen$/sehen/`
+	`/sprichen$/sprechen/`
+	`/triffen$/treffen/`
+	`/\b(um|durch|ein|auf|hin|her|runter) ([^ ]+)$/$1$2/`
+	`/fähren$/fahren/`
