@@ -1,0 +1,22 @@
+= Tests
+- {Zero FirstResult} => First
+- {One SecondResult} => Second
+- {Extension CombinedResult} => First Second
+- {ExtensionOhneSpace CombinedResult} => FirstSecond
+
+== Zero FirstResult
+- First
+- Second
+
+== One SecondResult
+- First
+- Second
+
+== Extension CombinedResult
+- First {Extension}
+
+== Extension
+- Second
+
+== ExtensionOhneSpace CombinedResult
+- First{Extension}
