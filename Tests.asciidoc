@@ -9,8 +9,12 @@ ifdef::env-github[:outfilesuffix: .adoc]
 - <<Weisheiten#Offene Fragen,Offene Fragen>>
 - link:Weisheiten#Offene%20Fragen[]
 - link:#Extension[]
-- link:Weisheiten#Offene%20Fragen[,/nominativ singular/]
-- link:#Extension[Extension _plural akkusativ_] _plural akkusativ_
+- link:Adjektiv[Adektiv _schwach weiblich singular akkusativ_]
+
+_g1 in weiblich, männlich, sächlich_;
+_n1 in singular, plural_
+
+- link:Adjektiv[Adektiv _schwach g1 n1 akkusativ_]
 
 == Zero FirstResult
 - First
