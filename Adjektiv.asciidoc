@@ -1,4 +1,4 @@
-= Adjektiv
+== Adjektiv
 
 _schwach männlich, weiblich, sächlich Nominativ_
 
