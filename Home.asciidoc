@@ -11,3 +11,5 @@ link:Adjektiv[] kann Adjektive beugen.
 link:Affirmation[] hilft dir, dich anders zu fühlen.
 
 link:Calm_Down[] hilft dir, dich anders zu fühlen.
+
+link:Fünf_Sätze[] lässt dich lachen.
