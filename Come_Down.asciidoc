@@ -4,7 +4,8 @@ Dann bist du hier genau richtig.
 Gehe diese Übungen durch!
 
 * Nenne mir 5 Dinge, die du siehst, und sind <<farbig>>!
-* Was ist dein <<Lieblingsetwas>>?
+* Was ist dein <<Lieblingsetwas>>~männlich~?
+* Was ist deine <<Lieblingsetwas>>~weiblich~?
 * Nenne mir ein Tier <<mit etwas>>!
 * Nenne mir ein Tier, das <<etwas tut>>!
 
@@ -38,5 +39,11 @@ Gehe diese Übungen durch!
 * weiss
 
 == Lieblingsetwas
+
+_männlich_
+
 * Lieblingsessen
+
+_weiblich_
+
 * Lieblingsfarbe
