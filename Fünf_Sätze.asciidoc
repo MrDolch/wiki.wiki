@@ -18,7 +18,7 @@
 * <<irgendwegen>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<etwas tun>>
 * <<irgendwann>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<irgendwegen>>^?^ <<etwas tun>>
 * <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgendwegen>>^?^ <<etwas tun>>
-* <<irgendwie>> <<tut>> <<jemand>> <<irgentwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
+* <<irgendwie>> <<tut>> <<jemand>> <<irgendwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
 
 == nicht
 
@@ -51,4 +51,8 @@
 == irgendwie
 
 - link:irgendwie#irgendwie[irgendwie]
+
+== irgendwo
+
+- link:irgendwo#irgendwo[irgendwo]
 
