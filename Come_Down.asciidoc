@@ -3,10 +3,30 @@ Deine Gedanken kommen nicht zur Ruhe?
 Dann bist du hier genau richtig.
 Gehe diese Übungen durch!
 
-* Nenne mir etwas, das du siehst und es ist <<Farbe>>!
+* Nenne mir 5 Dinge, die du siehst, und sind <<farbig>>!
 * Was ist dein <<Lieblingsetwas>>?
+* Nenne mir ein Tier <<mit etwas>>!
+* Nenne mir ein Tier, das <<etwas tut>>!
 
-== Farbe
+== mit etwas
+- mit 8 Beinen
+- mit weichem Fell
+- mit zwei Farben
+
+== etwas tut
+- fliegt
+- brüllt
+- singt
+- schwimmt
+- schnell rennt
+- langsam läuft
+- Fleisch frisst
+- Pflanzen frisst
+- Fleisch gibt
+- schöne Augen hat
+- <<farbig>> ist
+
+== farbig
 * rot
 * blau
 * grün
