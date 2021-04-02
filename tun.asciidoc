@@ -32,3 +32,15 @@ Jeder tut etwas tun. so ist die Welt.
 	`/triffen$/treffen/`
 	`/\b(um|durch|ein|auf|hin|her|runter) ([^ ]+)$/$1$2/`
 	`/fähren$/fahren/`
+
+== tut
+* will
+* kann
+* möchte
+* wollte
+* würde
+* tut
+* soll
+* sollte
+* könnte
+* darf
