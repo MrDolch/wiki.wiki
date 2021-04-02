@@ -1,0 +1,35 @@
+
+== jemand
+* er
+* sie
+* jemand
+
+_g in weiblich, männlich, sächlich_
+
+_f in Nominativ_
+
+* link:Artikel#Artikel[Artikel~schwach~ ~g~ ~f~] link:Adjektiv#Adjektiv[Adjektiv~stark~ ~g~ ~f~^?^] link:Typ#Typ[Typ~g~ ~f~]
+
+== jemanden
+* ihn
+* sie
+* jemanden
+
+_g in weiblich, männlich, sächlich_
+
+_f in Akkusativ_
+
+* link:Artikel#Artikel[Artikel~schwach~ ~g~ ~f~] link:Adjektiv#Adjektiv[Adjektiv~stark~ ~g~ ~f~^?^] link:Typ#Typ[Typ~g~ ~f~]
+
+== jemandem
+
+* ihm
+* ihr
+* jemandem
+* <<jemandem>> und <<jemandem>>
+
+_g in weiblich, männlich, sächlich_
+
+_f in Dativ_
+
+* link:Artikel#Artikel[Artikel~schwach~ ~g~ ~f~] link:Adjektiv#Adjektiv[Adjektiv~stark~ ~g~ ~f~^?^] link:Typ#Typ[Typ~g~ ~f~]
