@@ -12,12 +12,12 @@
 
 == Rohsatz
 
-* <<jemand>> <<tut etwas>> <<irgentwegen>>^?^ <<irgendwann>>^?^ <<irgendwie>>^?^
-* <<irgentwegen>> <<tut etwas>> <<jemand>> <<irgendwann>>^?^ <<irgendwie>>^?^
-* <<jemand>> <<tut>> <<irgendwann>>^?^ <<irgendwie>>^?^ <<irgentwegen>>^?^ <<etwas tun>>
-* <<irgentwegen>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<etwas tun>>
-* <<irgendwann>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<irgentwegen>>^?^ <<etwas tun>>
-* <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgentwegen>>^?^ <<etwas tun>>
+* <<jemand>> <<tut etwas>> <<irgendwegen>>^?^ <<irgendwann>>^?^ <<irgendwie>>^?^
+* <<irgendwegen>> <<tut etwas>> <<jemand>> <<irgendwann>>^?^ <<irgendwie>>^?^
+* <<jemand>> <<tut>> <<irgendwann>>^?^ <<irgendwie>>^?^ <<irgendwegen>>^?^ <<etwas tun>>
+* <<irgendwegen>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<etwas tun>>
+* <<irgendwann>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<irgendwegen>>^?^ <<etwas tun>>
+* <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgendwegen>>^?^ <<etwas tun>>
 * <<irgendwie>> <<tut>> <<jemand>> <<irgentwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
 
 == nicht
@@ -39,3 +39,16 @@
 == etwas tun
 
 - link:tun#etwas-tun[etwas tun]
+
+== irgendwegen
+
+- link:irgendwegen#irgendwegen[irgendwegen]
+
+== irgendwann
+
+- link:irgendwann#irgendwann[irgendwann]
+
+== irgendwie
+
+- link:irgendwie#irgendwie[irgendwie]
+
