@@ -20,7 +20,14 @@
 * <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgentwegen>>^?^ <<etwas tun>>
 * <<irgendwie>> <<tut>> <<jemand>> <<irgentwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
 
-
 == nicht
 
 * nicht
+
+== jemand
+
+- link:Jemand#jemand[jemand]
+
+== tut etwas
+
+- link:tun#tut%20etwas[tut etwas]
