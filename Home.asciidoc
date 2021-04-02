@@ -1,19 +1,9 @@
-Welcome to the wiki wiki!
+== Willkommen zum Backend des Phrasendreschers!
 
-<<h3,h3 single>>
+Hier stehen die Definitionen zu den einzelnen Themen.
 
-= H1
+== Definitionen
 
-Text
+link:Weisheiten[] liefert verschiedene weise Sprüche.
 
-== H2
-
-* Aufzählung
-* Zeile 2
-
-=== H3
-
-_Schräg_
-*Fett*
-{Variable}
-{Variable _Parmeters_}
+link:Adjektiv[] kann Adjektive beugen.
