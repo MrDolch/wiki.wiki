@@ -2,7 +2,7 @@
 
 Hier stehen die Definitionen zu den einzelnen Themen.
 
-== Definitionen
+== Themen
 
 link:Weisheiten[] liefert verschiedene weise Sprüche.
 
