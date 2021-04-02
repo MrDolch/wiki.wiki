@@ -1,0 +1,26 @@
+* <h3> {jemand!}</h3><hr size="1"><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><hr size="1">
+* <h3> {etwas tun!}</h3><hr size="1"><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><p> {Satz}.</p><hr size="1">
+
+
+== Satz
+* <<Rohsatz>>
+	`/^, //`
+	`/ +/ /`
+	`/ ,/,/`
+	`/,,/,/`
+	`/,\././`
+
+== Rohsatz
+
+* <<jemand>> <<tut etwas>> <<irgentwegen>>^?^ <<irgendwann>>^?^ <<irgendwie>>^?^
+* <<irgentwegen>> <<tut etwas>> <<jemand>> <<irgendwann>>^?^ <<irgendwie>>^?^
+* <<jemand>> <<tut>> <<irgendwann>>^?^ <<irgendwie>>^?^ <<irgentwegen>>^?^ <<etwas tun>>
+* <<irgentwegen>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<etwas tun>>
+* <<irgendwann>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<irgentwegen>>^?^ <<etwas tun>>
+* <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgentwegen>>^?^ <<etwas tun>>
+* <<irgendwie>> <<tut>> <<jemand>> <<irgentwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
+
+
+== nicht
+
+* nicht
