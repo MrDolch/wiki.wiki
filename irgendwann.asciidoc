@@ -6,3 +6,6 @@
 * von Zeit zu Zeit
 * jeden Abend
 * samstags
+
+== todo
+* , wenn {irgendwo?} {jemand} {etwas tut},
