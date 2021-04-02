@@ -1,5 +1,5 @@
-* <h3> <<jemand>>^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
-* <h3> <<etwas tun>>^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
+* <h3> link:jemand#jemand[jemand]^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
+* <h3> link:tun#etwas-tun[etwas tun]^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
 
 
 == Satz
@@ -12,47 +12,14 @@
 
 == Rohsatz
 
-* <<jemand>> <<tut etwas>> <<irgendwegen>>^?^ <<irgendwann>>^?^ <<irgendwie>>^?^
-* <<irgendwegen>> <<tut etwas>> <<jemand>> <<irgendwann>>^?^ <<irgendwie>>^?^
-* <<jemand>> <<tut>> <<irgendwann>>^?^ <<irgendwie>>^?^ <<irgendwegen>>^?^ <<etwas tun>>
-* <<irgendwegen>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<etwas tun>>
-* <<irgendwann>> <<tut>> <<jemand>> <<irgendwie>>^?^ <<irgendwegen>>^?^ <<etwas tun>>
-* <<irgendwo>> <<tut>> <<jemand>> <<irgendwie>>^?^  <<irgendwegen>>^?^ <<etwas tun>>
-* <<irgendwie>> <<tut>> <<jemand>> <<irgendwegen>>^?^ <<irgendwo>>^?^ <<etwas tun>>
+* link:jemand#jemand[jemand] link:tun#tut-etwas[tut etwas] link:irgendwegen#irgendwegen[irgendwegen^?^] link:irgendwann#irgendwann[irgendwann^?^] link:irgendwie#irgendwie[irgendwie^?^]
+* link:irgendwegen#irgendwegen[irgendwegen] link:tun#tut-etwas[tut etwas] link:jemand#jemand[jemand] link:irgendwann#irgendwann[irgendwann^?^] link:irgendwie#irgendwie[irgendwie^?^]
+* link:jemand#jemand[jemand] link:tun#tut[tut] link:irgendwann#irgendwann[irgendwann^?^] link:irgendwie#irgendwie[irgendwie^?^] link:irgendwegen#irgendwegen[irgendwegen^?^] link:tun#etwas-tun[etwas tun]
+* link:irgendwegen#irgendwegen[irgendwegen] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwie#irgendwie[irgendwie^?^] link:tun#etwas-tun[etwas tun]
+* link:irgendwann#irgendwann[irgendwann] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwie#irgendwie[irgendwie^?^] link:irgendwegen#irgendwegen[irgendwegen^?^] link:tun#etwas-tun[etwas tun]
+* link:irgendwo#irgendwo[irgendwo] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwie#irgendwie[irgendwie^?^]  link:irgendwegen#irgendwegen[irgendwegen^?^] link:tun#etwas-tun[etwas tun]
+* link:irgendwie#irgendwie[irgendwie] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwegen#irgendwegen[irgendwegen^?^] link:irgendwo#irgendwo[irgendwo^?^] link:tun#etwas-tun[etwas tun]
 
 == nicht
 
 * nicht
-
-== jemand
-
-- link:jemand#jemand[jemand]
-
-== tut etwas
-
-- link:tun#tut-etwas[tut etwas]
-
-== tut
-
-- link:tun#tut[tut]
-
-== etwas tun
-
-- link:tun#etwas-tun[etwas tun]
-
-== irgendwegen
-
-- link:irgendwegen#irgendwegen[irgendwegen]
-
-== irgendwann
-
-- link:irgendwann#irgendwann[irgendwann]
-
-== irgendwie
-
-- link:irgendwie#irgendwie[irgendwie]
-
-== irgendwo
-
-- link:irgendwo#irgendwo[irgendwo]
-
