@@ -9,3 +9,5 @@ link:Weisheiten[] liefert verschiedene weise Sprüche.
 link:Adjektiv[] kann Adjektive beugen.
 
 link:Affirmation[] hilft dir, dich anders zu fühlen.
+
+link:Come%20Down[Come Down] hilft dir, dich anders zu fühlen.
