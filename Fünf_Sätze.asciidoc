@@ -30,4 +30,12 @@
 
 == tut etwas
 
-- link:tun#tut%20etwas[tut etwas]
+- link:tun#tut-etwas[tut etwas]
+
+== tut
+
+- link:tun#tut[tut]
+
+== etwas tun
+
+- link:tun#etwas-tun[etwas tun]
