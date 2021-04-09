@@ -12,4 +12,4 @@ link:Affirmation[] hilft dir, dich anders zu fühlen.
 
 link:Calm_Down[] hilft dir, dich anders zu fühlen.
 
-link:Fünf_Sätze[] lässt dich lachen.
+link:Komplexer_Satz[] lässt dich lachen.
