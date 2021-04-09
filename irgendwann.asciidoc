@@ -6,6 +6,12 @@
 * von Zeit zu Zeit
 * jeden Abend
 * samstags
+* jedes Jahr
+* jeden Tag
+* einmal im Jahr
+* einmal am Tag
+* niemals
+* nie im Leben
 
 == todo
 * , wenn {irgendwo?} {jemand} {etwas tut},
