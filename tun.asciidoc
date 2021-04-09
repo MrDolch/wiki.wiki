@@ -47,6 +47,3 @@ Jeder tut etwas tun. so ist die Welt.
 * sollte
 * könnte
 * darf
-* verhindert
-* beginnt
-* beendet
