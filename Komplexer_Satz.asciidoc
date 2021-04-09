@@ -1,6 +1,5 @@
-* <h3> link:jemand#jemand[jemand]^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
-* <h3> link:tun#etwas-tun[etwas tun]^!^</h3><hr size="1"><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><p> <<Satz>>.</p><hr size="1">
-
+* <h3> link:jemand#jemand[jemand]^!^</h3><hr size="1"><p> <<Satz>>.</p><hr size="1">
+* <h3> link:tun#etwas-tun[etwas tun]^!^</h3><hr size="1"><p> <<Satz>>.</p><hr size="1">
 
 == Satz
 * <<Rohsatz>>
