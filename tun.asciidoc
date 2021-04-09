@@ -5,7 +5,7 @@ Jeder tut etwas tun. so ist die Welt.
 == tut etwas
 
 - arbeitet 
-- beauftragt link:jemand#jemanden[jemanden~singular~ ~akkusativ~^?^]  link:irgendwann#irgendwann[irgendwann^?^] <<etwas zu tun>>
+- beauftragt link:irgendwann#irgendwann[irgendwann^?^] <<etwas zu tun>>
 - trinkt
 - macht Hausaufgaben
 - feiert Geburtstag
@@ -49,4 +49,4 @@ Jeder tut etwas tun. so ist die Welt.
 * verhindert
 * beginnt
 * beendet
-* ermutigt
+* ermutigt link:jemand#jemanden[jemanden~singular~ ~akkusativ~]
