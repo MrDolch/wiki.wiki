@@ -2,15 +2,15 @@
 
 Jeder tut etwas tun. so ist die Welt.
 
-== tut etwas
+== tut ... etwas
 
-- arbeitet 
-- beauftragt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] <<etwas zu tun>>
+- arbeitet ...
+- beauftragt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] ... <<etwas zu tun>>
 - beisst ... link:jemand#jemanden[jemanden~singular~ ~akkusativ~]
-- ermutigt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] <<etwas zu tun>>
-- trinkt
-- macht Hausaufgaben
-- feiert Geburtstag
+- ermutigt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] ... <<etwas zu tun>>
+- trinkt ...
+- macht ... Hausaufgaben
+- feiert ... Geburtstag
 
 == etwas zu tun
 
