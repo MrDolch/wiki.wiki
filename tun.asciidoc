@@ -5,16 +5,16 @@ Jeder tut etwas tun. so ist die Welt.
 == tut ... etwas
 
 - arbeitet ...
-- beauftragt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] ... <<etwas zu tun>>
+- beauftragt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] <<etwas ... zu tun>>
 - beisst ... link:jemand#jemanden[jemanden~singular~ ~akkusativ~]
-- ermutigt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] ... <<etwas zu tun>>
+- ermutigt link:jemand#jemanden[jemanden~singular~ ~akkusativ~] <<etwas ... zu tun>>
 - trinkt ...
 - macht ... Hausaufgaben
 - feiert ... Geburtstag
 
-== etwas zu tun
+== etwas ... zu tun
 
-* <<etwas tun>>
+* <<etwas ... tun>>
     `/([^ ]+)$/ zu $1/`
     `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
 * <<etwas tun>>
