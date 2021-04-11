@@ -17,7 +17,7 @@ Jeder tut etwas tun. so ist die Welt.
 * <<etwas ... tun>>
     `/([^ ]+)$/ zu $1/`
     `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
-* <<etwas tun>>
+* <<etwas ... tun>>
     `/([^ ]+)$/ zu $1/`
     `/\b(zu) (um|durch|ein|auf|hin|her|runter)\B/$2$1/`
 
