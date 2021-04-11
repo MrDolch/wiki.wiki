@@ -3,6 +3,11 @@
 * er
 * sie
 * jemand
+* jeder
+* jede
+* niemand
+* keiner
+* keine
 
 _g in weiblich, männlich, sächlich_
 
