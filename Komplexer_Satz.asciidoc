@@ -10,8 +10,8 @@
 
 == Rohsatz
 
-* link:jemand#jemand[jemand] link:tun#tut-etwas[tut etwas] <-link:irgendwegen#irgendwegen[irgendwegen^?^] <-link:irgendwann#irgendwann[irgendwann^?^] <-link:irgendwie#irgendwie[irgendwie^?^]
-* link:irgendwegen#irgendwegen[irgendwegen] link:tun#tut-etwas[tut etwas] <-link:jemand#jemand[jemand] <-link:irgendwann#irgendwann[irgendwann^?^] <-link:irgendwie#irgendwie[irgendwie^?^]
+* link:jemand#jemand[jemand] link:tun#tut--etwas[tut ... etwas] <-link:irgendwegen#irgendwegen[irgendwegen^?^] <-link:irgendwann#irgendwann[irgendwann^?^] <-link:irgendwie#irgendwie[irgendwie^?^]
+* link:irgendwegen#irgendwegen[irgendwegen] link:tun#tut--etwas[tut ... etwas] <-link:jemand#jemand[jemand] <-link:irgendwann#irgendwann[irgendwann^?^] <-link:irgendwie#irgendwie[irgendwie^?^]
 * link:jemand#jemand[jemand] link:tun#tut[tut] link:irgendwann#irgendwann[irgendwann^?^] link:irgendwie#irgendwie[irgendwie^?^] link:irgendwegen#irgendwegen[irgendwegen^?^] link:tun#etwas-tun[etwas tun]
 * link:irgendwegen#irgendwegen[irgendwegen] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwie#irgendwie[irgendwie^?^] link:tun#etwas-tun[etwas tun]
 * link:irgendwann#irgendwann[irgendwann] link:tun#tut[tut] link:jemand#jemand[jemand] link:irgendwie#irgendwie[irgendwie^?^] link:irgendwegen#irgendwegen[irgendwegen^?^] link:tun#etwas-tun[etwas tun]
