@@ -6,7 +6,7 @@ Hier stehen die Definitionen zu den einzelnen Themen.
 
 link:Weisheiten[] liefert verschiedene weise Sprüche.
 
-link:Adjektiv[] kann Adjektive beugen.
+link:Person[] kann jegliche Person generieren.
 
 link:Affirmation[] hilft dir, dich anders zu fühlen.
 
